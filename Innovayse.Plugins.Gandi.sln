@@ -1,0 +1,25 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Innovayse.Plugins.Gandi", "src\Innovayse.Plugins.Gandi\Innovayse.Plugins.Gandi.csproj", "{DFF91154-C30E-53CC-D758-31DFA5EBA058}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Innovayse.Plugins.Gandi.Tests", "tests\Innovayse.Plugins.Gandi.Tests\Innovayse.Plugins.Gandi.Tests.csproj", "{5F2719EB-23F9-5864-C90B-699EB0844DA5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DFF91154-C30E-53CC-D758-31DFA5EBA058}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DFF91154-C30E-53CC-D758-31DFA5EBA058}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DFF91154-C30E-53CC-D758-31DFA5EBA058}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DFF91154-C30E-53CC-D758-31DFA5EBA058}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5F2719EB-23F9-5864-C90B-699EB0844DA5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5F2719EB-23F9-5864-C90B-699EB0844DA5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5F2719EB-23F9-5864-C90B-699EB0844DA5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5F2719EB-23F9-5864-C90B-699EB0844DA5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

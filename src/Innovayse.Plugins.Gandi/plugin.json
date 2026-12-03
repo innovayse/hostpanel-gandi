@@ -1,0 +1,40 @@
+{
+  "manifestVersion": 2,
+  "id": "gandi",
+  "name": "Gandi",
+  "version": "1.0.0",
+  "author": "Innovayse",
+  "description": "Registers, transfers and renews domains at Gandi, and manages nameservers, lock, contacts, LiveDNS records and e-mail forwarding through the Gandi v5 API.",
+  "type": "Registrar",
+  "category": "Domains",
+  "entryPoint": "Innovayse.Plugins.Gandi.GandiRegistrarPlugin",
+  "sdkVersion": "1.0",
+  "sdkPackageVersion": "3.19.0",
+  "minHostVersion": "0.12.0",
+  "license": "Proprietary",
+  "permissions": [],
+  "documentationUrl": "https://github.com/innovayse/hostpanel-gandi#readme",
+  "supportUrl": "https://github.com/innovayse/hostpanel-gandi/issues",
+  "tags": [ "domains", "registrar", "dns" ],
+  "showInIntegrations": true,
+  "integrationsCategory": "Registrars",
+  "capabilities": [ "registrarOperations", "registrarWhois", "registrarDnsManagement", "registrarEmailForwarding" ],
+  "settings": [
+    { "key": "accessToken", "label": "settings.accessToken", "type": "secret", "required": true, "connectionRole": "apiKey", "description": "settings.accessToken.help" },
+    { "key": "sharingId", "label": "settings.sharingId", "type": "text", "required": false, "connectionRole": "accountName", "description": "settings.sharingId.help" },
+    { "key": "testMode", "label": "settings.testMode", "type": "boolean", "default": "false", "connectionRole": "testMode", "description": "settings.testMode.help" },
+    { "key": "pricingTlds", "label": "settings.pricingTlds", "type": "text", "default": "com,net,org", "description": "settings.pricingTlds.help" }
+  ],
+  "locales": {
+    "en": {
+      "settings.accessToken": "Personal access token",
+      "settings.accessToken.help": "A Gandi personal access token with the Domains and LiveDNS permissions (and Email for forwarding). Stored encrypted and never shown again.",
+      "settings.sharingId": "Organization (sharing id)",
+      "settings.sharingId.help": "Optional. The id of the Gandi organization that owns the domains and pays for orders.",
+      "settings.testMode": "Use the Gandi sandbox",
+      "settings.testMode.help": "Calls api.sandbox.gandi.net instead of the live API. A sandbox token is created in the sandbox admin.",
+      "settings.pricingTlds": "Top level domains to price",
+      "settings.pricingTlds.help": "Comma separated list (at most 50) of top level domains whose prices are read, for example com,net,org."
+    }
+  }
+}

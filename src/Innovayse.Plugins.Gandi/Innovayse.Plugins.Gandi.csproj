@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>Innovayse.Plugins.Gandi</RootNamespace>
+    <AssemblyName>Innovayse.Plugins.Gandi</AssemblyName>
+    <!-- Must equal "version" in plugin.json and the release tag without the v. -->
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- ExcludeAssets="runtime": the host already loads Hostpanel.Sdk.dll; a second copy breaks every cast. -->
+    <PackageReference Include="Hostpanel.Sdk" ExcludeAssets="runtime" />
+    <!-- Provided by the host at run time; referenced for compile only. -->
+    <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" ExcludeAssets="runtime" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" ExcludeAssets="runtime" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="plugin.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Innovayse.Plugins.Gandi.Tests" />
+  </ItemGroup>
+</Project>
