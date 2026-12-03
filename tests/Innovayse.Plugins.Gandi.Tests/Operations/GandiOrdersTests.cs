@@ -318,7 +318,7 @@ public sealed class GandiOrdersTests
         await bed.Plugin.RegisterAsync(Registration() with { Contact = contact }, CancellationToken.None);
 
         var post = bed.Server.Requests.Should().ContainSingle(call => call.Method == "POST").Subject;
-        post.Body.Should().Contain("\"phone\":\"+33.123456789\"").And.Contain("\"state\":\"FR-IDF\"");
+        post.Body.Should().Contain("\"phone\":\"\\u002B33.123456789\"").And.Contain("\"state\":\"FR-IDF\"");
     }
 
     /// <summary>A contact with no phone at all is refused before anything is sent.</summary>
