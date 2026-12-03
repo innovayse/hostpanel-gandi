@@ -7,6 +7,7 @@
   "description": "Registers, transfers and renews domains at Gandi, and manages nameservers, lock, contacts, LiveDNS records and e-mail forwarding through the Gandi v5 API.",
   "type": "Registrar",
   "category": "Domains",
+  "icon": "assets/icon.png",
   "entryPoint": "Innovayse.Plugins.Gandi.GandiRegistrarPlugin",
   "sdkVersion": "1.0",
   "sdkPackageVersion": "3.19.0",
