@@ -70,6 +70,17 @@ Tested against vendor test environment: not yet.
 The unit tests run the plugin against a local stub of the Gandi API. Before the first live use, run through the
 assumptions listed above and in the operator guide on a Gandi test account.
 
+## Brand assets
+
+The Gandi name and logo belong to Gandi SAS and are used here only to identify the service this plugin connects to; they
+are not licensed under this repository's license. The logo in the cover and the screenshots is `logo-gandi-black.png`,
+unaltered, from the logo package on Gandi's press kit page (`https://news.gandi.net/fr/presskit/`, package
+`https://news.gandi.net/wp-content/uploads/2020/02/logo-gandi-png.zip`). The plugin icon,
+`src/Innovayse.Plugins.Gandi/assets/icon.png`, is the official 192 pixel Gandi app icon published by Gandi on that same
+site (`https://news.gandi.net/wp-content/uploads/2021/06/cropped-gandi-favicon-192.9d8e7b4c4306-192x192.png`), unaltered.
+The design sources in `design/` embed the logo file byte for byte, and the cover and the screenshots in `screenshots/` are
+rendered from them at 1600 by 1000. `BrandAssetsTests` pins the files by SHA-256.
+
 ## Development
 
 Rules for changing this repository are in [rules/](rules/README.md). Build and test in a container with the
