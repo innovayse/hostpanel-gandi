@@ -1,0 +1,2 @@
+# gitleaks false positives, reviewed: test fixtures with synthetic or documented sample values, PEM marker strings, format samples and character alphabets. No live credential.
+2dc09cfd11189dbe77165b431a1c0f2a145854d1:tests/Innovayse.Plugins.Gandi.Tests/Fixtures/GandiTestbed.cs:generic-api-key:12
